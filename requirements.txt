@@ -1,0 +1,13 @@
+gradio
+matplotlib
+joblib
+bertopic==0.16.0
+sentence-transformers==5.2.3
+torch
+lightgbm
+
+transformers
+pandas==2.3.3
+numpy==1.26.4
+scikit-learn==1.7.2
+safetensors
